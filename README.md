@@ -13,5 +13,5 @@
 |-------|-------|
 | **Languages** | Rust · Python · Bash · Markdown · HTML · CSS · Javascript |
 | **Tools** | Git · Rustup · Cargo · Distrobox · Docker · WSL · VSCode CLI |
-| **Editor** | Visual Studio Code |
-| **OS** | Ubuntu |
+| **Editor** | Zed |
+| **OS** | Arch Linux w/ KDE Plasma |
